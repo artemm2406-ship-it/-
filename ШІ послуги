@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI Survival Engine — Швидкі ШІ-послуги</title>
+  <meta name="description" content="Генерація презентацій, рефератів, рішень задач, перекладів і логотипів за хвилини. Працює автоматично.">
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;margin:0;color:#111}
+    header{background:#0b74da;color:#fff;padding:22px}
+    .container{max-width:980px;margin:20px auto;padding:0 16px}
+    .card{border:1px solid #e3e3e3;border-radius:8px;padding:16px;margin:12px 0}
+    .services{display:flex;flex-wrap:wrap;gap:12px}
+    .svc{flex:1 1 220px;background:#f9f9f9;padding:12px;border-radius:8px}
+    .cta{display:inline-block;background:#0b74da;color:#fff;padding:10px 14px;border-radius:6px;text-decoration:none}
+    footer{margin:40px 0;color:#666;font-size:14px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>AI Survival Engine</h1>
+      <div>Тексти, реферати, презентації, рішення задач — за 1–10 хвилин</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Як це працює</h2>
+      <ol>
+        <li>Оберіть послугу</li>
+        <li>Оплатіть карткою</li>
+        <li>Отримайте результат у Telegram або на пошту — автоматично</li>
+      </ol>
+      <a class="cta" href="/order.html">Замовити зараз</a>
+    </section>
+
+    <section class="card">
+      <h2>Наші послуги</h2>
+      <div class="services">
+        <div class="svc"><strong>Реферати</strong><p>від 60 грн</p></div>
+        <div class="svc"><strong>Презентації</strong><p>від 80 грн</p></div>
+        <div class="svc"><strong>Рішення задач</strong><p>від 20 грн</p></div>
+        <div class="svc"><strong>Переклади PDF</strong><p>від 40 грн</p></div>
+        <div class="svc"><strong>Логотипи</strong><p>від 30 грн</p></div>
+        <div class="svc"><strong>Розшифровка аудіо</strong><p>від 50 грн</p></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Гарантії</h2>
+      <ul>
+        <li>Результат за 1–10 хвилин</li>
+        <li>Повернення коштів — якщо результат не відповідає опису</li>
+        <li>Повна анонімність</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Контакти</h2>
+      <p>Telegram: <strong>@your_bot</strong></p>
+      <p>Email: <strong>help@aisurvival.example</strong></p>
+    </section>
+  </main>
+
+  <footer class="container">
+    <p>© AI Survival Engine — автоматичні ШІ-послуги</p>
+  </footer>
+</body>
+</html>
